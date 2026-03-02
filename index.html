@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thanushree | Data Science Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: white;
+            overflow-x: hidden;
+            transition: 0.4s;
+        }
+
+        /* Floating Background Effects */
+        .blob {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, #6366f1, transparent);
+            filter: blur(120px);
+            opacity: 0.4;
+            z-index: -1;
+            animation: float 10s infinite alternate ease-in-out;
+        }
+
+        .blob2 {
+            top: 50%;
+            left: 60%;
+            background: radial-gradient(circle, #06b6d4, transparent);
+        }
+
+        @keyframes float {
+            from { transform: translateY(-50px); }
+            to { transform: translateY(50px); }
+        }
+
+        /* Navbar */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(12px);
+            padding: 18px;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .toggle-btn {
+            position: absolute;
+            right: 20px;
+            top: 15px;
+            background: #6366f1;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+        }
+
+        header {
+            text-align: center;
+            padding: 120px 20px 80px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .typing {
+            font-size: 1.2rem;
+            margin-top: 15px;
+            color: #93c5fd;
+        }
+
+        section {
+            max-width: 950px;
+            margin: auto;
+            padding: 80px 20px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 0.8s ease;
+        }
+
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            border-left: 4px solid #6366f1;
+            padding-left: 12px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.06);
+            backdrop-filter: blur(15px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+        }
+
+        ul {
+            line-height: 1.9;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin-top: 12px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, #6366f1, #06b6d4);
+            border: none;
+            border-radius: 25px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+            background: rgba(255,255,255,0.05);
+        }
+
+        /* Light Mode */
+        .light-mode {
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        .light-mode nav {
+            background: rgba(0,0,0,0.05);
+        }
+
+        .light-mode .card {
+            background: rgba(255,255,255,0.9);
+            color: #0f172a;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="blob"></div>
+<div class="blob blob2"></div>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Contact</a>
+    <button class="toggle-btn" onclick="toggleMode()">Mode</button>
+</nav>
+
+<header>
+    <h1>Hi, I'm Thanushree C 👋</h1>
+    <div class="typing"></div>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        I am a passionate Computer Science student specializing in Data Science. 
+        I have a strong interest in data analysis and solving real-world problems using data-driven approaches. 
+        I enjoy working with Python, SQL, and visualization tools to extract meaningful insights from data.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <ul>
+            <li><b>Sai Vidya Institute of Technology</b><br>
+            Bachelor of Engineering in CSE (Data Science)<br>
+            2023 – Present</li>
+
+            <li><b>Presidency PU College</b><br>
+            PCMB<br>
+            2021 – 2023</li>
+
+            <li><b>Cambridge English High School</b><br>
+            SSLC<br>
+            2021</li>
+        </ul>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+        <b>Technical Skills:</b>
+        <ul>
+            <li>Python</li>
+            <li>SQL (Basics)</li>
+            <li>Tableau (Basics)</li>
+            <li>Power BI (Basics)</li>
+        </ul>
+
+        <b>Soft Skills:</b>
+        <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Leadership Skills</li>
+            <li>Time Management</li>
+            <li>Conflict Management</li>
+        </ul>
+    </div>
+</section>
+
+<section id="project">
+    <h2>Project</h2>
+    <div class="card">
+        <h3>Mental Health and Stress Level Monitoring System</h3>
+        <ul>
+            <li>Developed an AI-based system to monitor stress levels using facial expressions, voice tone, text sentiment, and questionnaire data.</li>
+            <li>Built a full-stack web application using HTML, CSS, JavaScript, Node.js, and Express.js.</li>
+            <li>Designed a stress prediction scoring model using weighted multimodal data analysis.</li>
+            <li>Created dashboards using Chart.js to visualize stress trends and emotional insights.</li>
+            <li>Implemented database storage using MySQL/SQLite.</li>
+            <li>Integrated authentication using JWT and encryption.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>If you find my portfolio interesting, feel free to email me at:</p>
+        <p><b>thanushreec.568@gmail.com</b></p>
+
+        <h3>Send a Message</h3>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Thanushree | Data Science Portfolio</p>
+</footer>
+
+<script>
+    // Typing Effect
+    const text = "Computer Science Student | Data Science Enthusiast";
+    let i = 0;
+    function typeWriter() {
+        if (i < text.length) {
+            document.querySelector(".typing").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 50);
+        }
+    }
+    typeWriter();
+
+    // Scroll Animation
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+        sections.forEach(sec => {
+            if (sec.getBoundingClientRect().top < window.innerHeight - 100) {
+                sec.classList.add("show");
+            }
+        });
+    });
+
+    // Dark/Light Toggle
+    function toggleMode() {
+        document.body.classList.toggle("light-mode");
+    }
+</script>
+
+</body>
+</html>
